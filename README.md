@@ -1,1 +1,0 @@
-# Delivary-OOP2-3-Classes-Inheritance
